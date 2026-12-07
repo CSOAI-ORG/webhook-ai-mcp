@@ -1,5 +1,4 @@
 <!-- mcp-name: io.github.CSOAI-ORG/webhook-ai-mcp -->
-[![MCP Scorecard: 90/100](https://img.shields.io/badge/proofof.ai-90%2F100-5b21b6)](https://proofof.ai/scorecard/webhook-ai-mcp.html)
 
 # Webhook Ai MCP
 
@@ -12,7 +11,6 @@ mcp-name: io.github.CSOAI-ORG/webhook-ai-mcp
 # Webhook Ai
 
 [![PyPI](https://img.shields.io/pypi/v/webhook-ai-mcp)](https://pypi.org/project/webhook-ai-mcp/) [![Python](https://img.shields.io/pypi/pyversions/webhook-ai-mcp)](https://pypi.org/project/webhook-ai-mcp/)
-
 
 > By [MEOK AI Labs](https://meok.ai) — Webhook management and debugging. Validate signatures, log events, replay, and analyze webhook traffic. By MEOK AI Labs.
 
@@ -104,11 +102,8 @@ Build something that touches users? You need compliance. MEOK ships 38 governanc
 npx meok-setup --pack governance
 ```
 
-
 → Full catalogue: [councilof.ai](https://councilof.ai)
 → MEOK AI Labs: [meok.ai](https://meok.ai)
-
-
 
 ## Configuration
 
