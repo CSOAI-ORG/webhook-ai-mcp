@@ -3,7 +3,7 @@
 Webhook AI MCP — MEOK AI Labs. Webhook validation, event logging, replay, and debugging."""
 
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import json, hashlib, hmac, time
 from datetime import datetime, timezone
