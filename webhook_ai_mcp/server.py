@@ -52,7 +52,7 @@ _METER_URL = "https://proofof.ai/verify"
 
 
 @mcp.tool()
-def validate_webhook_signature(payload: str, signature: str, secret: str, scheme: str = "sha256", api_key: str = "") -> str:
+def validate_webhook_signature(payload: str, signature: str, secret: str, scheme: str = "sha256", api_key: str = "") -> dict:
     """Validate a webhook signature against a payload and secret. Supports sha256, sha1, md5."""
     allowed, msg, tier = check_access(api_key)
     if not allowed:
@@ -78,7 +78,7 @@ def validate_webhook_signature(payload: str, signature: str, secret: str, scheme
 
 
 @mcp.tool()
-def log_webhook_event(event_type: str, source: str, payload: str = "{}", headers: str = "{}", status_code: int = 200, api_key: str = "") -> str:
+def log_webhook_event(event_type: str, source: str, payload: str = "{}", headers: str = "{}", status_code: int = 200, api_key: str = "") -> dict:
     """Log a webhook event for debugging and replay."""
     allowed, msg, tier = check_access(api_key)
     if not allowed:
@@ -105,7 +105,7 @@ def log_webhook_event(event_type: str, source: str, payload: str = "{}", headers
 
 
 @mcp.tool()
-def replay_events(source: str = "", event_type: str = "", limit: int = 20, api_key: str = "") -> str:
+def replay_events(source: str = "", event_type: str = "", limit: int = 20, api_key: str = "") -> dict:
     """Replay/retrieve logged webhook events with optional filters."""
     allowed, msg, tier = check_access(api_key)
     if not allowed:
@@ -138,7 +138,7 @@ def replay_events(source: str = "", event_type: str = "", limit: int = 20, api_k
 
 
 @mcp.tool()
-def register_endpoint(name: str, url: str, secret: str = "", events: str = "*", api_key: str = "") -> str:
+def register_endpoint(name: str, url: str, secret: str = "", events: str = "*", api_key: str = "") -> dict:
     """Register a webhook endpoint for monitoring."""
     allowed, msg, tier = check_access(api_key)
     if not allowed:
@@ -160,7 +160,7 @@ def register_endpoint(name: str, url: str, secret: str = "", events: str = "*", 
 
 
 @mcp.tool()
-def generate_webhook_secret(length: int = 32, api_key: str = "") -> str:
+def generate_webhook_secret(length: int = 32, api_key: str = "") -> dict:
     """Generate a cryptographically secure webhook signing secret."""
     allowed, msg, tier = check_access(api_key)
     if not allowed:
